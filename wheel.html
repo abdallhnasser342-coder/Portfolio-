@@ -104,6 +104,8 @@ nav a{padding:8px;font-size:14px}
 .stats{gap:20px}
 }
 
+.legend{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;max-width:560px;margin:18px auto 0}
+.legend span{font-size:12px;color:var(--gold);border:1px solid #d9b36c44;border-radius:20px;padding:4px 11px}
 .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
 .badge{display:inline-block;font-size:12px;color:var(--gold);border:1px solid #d9b36c66;border-radius:20px;padding:3px 12px;margin-bottom:10px}
 .tile{display:block;background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:18px;transition:.25s}
@@ -132,15 +134,16 @@ nav a{padding:8px;font-size:14px}
 .note{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.8}
 </style></head><body>
 <header><div class="container nav">
-<a href="index.html" class="logo">ABDALLAH<span>.</span></a>
+<a href="index.html" class="logo" dir="ltr">ABDALLAH<span>.</span></a>
 <nav id="nav"><a href="index.html">الرئيسية</a><a href="services.html">خدماتنا</a><a href="work.html">أعمالنا</a><a href="pricing.html">الأسعار</a><a href="offers.html">العروض</a><a href="about.html">من نحن</a><a href="contact.html">تواصل</a></nav>
 <a href="order.html" class="btn">اطلب مشروعك</a>
 <button class="menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
 </div></header>
 <main><section class="inner-hero"><div class="container"><small class=gold>الجوائز</small><h1>عجلة الحظ</h1><p>لفة واحدة لكل زائر، والجايزة بتتسجل على جهازك، وتستخدمها على أي باقة.</p></div></section>
 <section class="section"><div class="container" style="text-align:center">
-<div class="wheelbox"><div class="wptr"></div><div id="rot"><svg viewBox="0 0 300 300"><path d="M150 150 L150.0 30.0 A120 120 0 0 1 234.9 65.1 Z" fill="#d9b36c" stroke="#090b10" stroke-width="2"/><text x="182.1" y="72.4" transform="rotate(-67.5 182.1 72.4)" text-anchor="middle" dominant-baseline="middle" font-size="11.5" font-weight="800" fill="#12100b" font-family="Cairo,sans-serif">خصم 10%</text><path d="M150 150 L234.9 65.1 A120 120 0 0 1 270.0 150.0 Z" fill="#8a6a2e" stroke="#090b10" stroke-width="2"/><text x="227.6" y="117.9" transform="rotate(-22.5 227.6 117.9)" text-anchor="middle" dominant-baseline="middle" font-size="11.5" font-weight="800" fill="#12100b" font-family="Cairo,sans-serif">صفحة زيادة</text><path d="M150 150 L270.0 150.0 A120 120 0 0 1 234.9 234.9 Z" fill="#b8894a" stroke="#090b10" stroke-width="2"/><text x="227.6" y="182.1" transform="rotate(22.5 227.6 182.1)" text-anchor="middle" dominant-baseline="middle" font-size="11.5" font-weight="800" fill="#12100b" font-family="Cairo,sans-serif">مراجعة فيسبوك</text><path d="M150 150 L234.9 234.9 A120 120 0 0 1 150.0 270.0 Z" fill="#6f5527" stroke="#090b10" stroke-width="2"/><text x="182.1" y="227.6" transform="rotate(67.5 182.1 227.6)" text-anchor="middle" dominant-baseline="middle" font-size="11.5" font-weight="800" fill="#12100b" font-family="Cairo,sans-serif">إعلانات بنص السعر</text><path d="M150 150 L150.0 270.0 A120 120 0 0 1 65.1 234.9 Z" fill="#e6c78a" stroke="#090b10" stroke-width="2"/><text x="117.9" y="227.6" transform="rotate(292.5 117.9 227.6)" text-anchor="middle" dominant-baseline="middle" font-size="11.5" font-weight="800" fill="#12100b" font-family="Cairo,sans-serif">خصم 15%</text><path d="M150 150 L65.1 234.9 A120 120 0 0 1 30.0 150.0 Z" fill="#9c7b3c" stroke="#090b10" stroke-width="2"/><text x="72.4" y="182.1" transform="rotate(337.5 72.4 182.1)" text-anchor="middle" dominant-baseline="middle" font-size="11.5" font-weight="800" fill="#12100b" font-family="Cairo,sans-serif">بانر مجانًا</text><path d="M150 150 L30.0 150.0 A120 120 0 0 1 65.1 65.1 Z" fill="#c49a52" stroke="#090b10" stroke-width="2"/><text x="72.4" y="117.9" transform="rotate(382.5 72.4 117.9)" text-anchor="middle" dominant-baseline="middle" font-size="11.5" font-weight="800" fill="#12100b" font-family="Cairo,sans-serif">مكالمة 20 د</text><path d="M150 150 L65.1 65.1 A120 120 0 0 1 150.0 30.0 Z" fill="#7d6130" stroke="#090b10" stroke-width="2"/><text x="117.9" y="72.4" transform="rotate(427.5 117.9 72.4)" text-anchor="middle" dominant-baseline="middle" font-size="11.5" font-weight="800" fill="#12100b" font-family="Cairo,sans-serif">خصم 500</text><circle cx="150" cy="150" r="26" fill="#111722" stroke="#d9b36c" stroke-width="2"/><circle cx="150" cy="150" r="6" fill="#d9b36c"/></svg></div></div>
+<div class="wheelbox"><div class="wptr"></div><div id="rot"><svg viewBox="0 0 300 300"><path d="M150 150 L150.0 30.0 A120 120 0 0 1 234.9 65.1 Z" fill="#d9b36c" stroke="#090b10" stroke-width="2"/><text class="lbl" data-tx="181.4" data-ty="74.2" x="181.4" y="74.2" text-anchor="middle" dominant-baseline="middle" font-size="11" font-weight="800" fill="#12100b" font-family="Cairo,sans-serif">خصم 10%</text><path d="M150 150 L234.9 65.1 A120 120 0 0 1 270.0 150.0 Z" fill="#8a6a2e" stroke="#090b10" stroke-width="2"/><text class="lbl" data-tx="225.8" data-ty="118.6" x="225.8" y="118.6" text-anchor="middle" dominant-baseline="middle" font-size="11" font-weight="800" fill="#ffffff" font-family="Cairo,sans-serif">صفحة زيادة</text><path d="M150 150 L270.0 150.0 A120 120 0 0 1 234.9 234.9 Z" fill="#b8894a" stroke="#090b10" stroke-width="2"/><text class="lbl" data-tx="225.8" data-ty="181.4" x="225.8" y="181.4" text-anchor="middle" dominant-baseline="middle" font-size="11" font-weight="800" fill="#12100b" font-family="Cairo,sans-serif">مراجعة</text><path d="M150 150 L234.9 234.9 A120 120 0 0 1 150.0 270.0 Z" fill="#6f5527" stroke="#090b10" stroke-width="2"/><text class="lbl" data-tx="181.4" data-ty="225.8" x="181.4" y="225.8" text-anchor="middle" dominant-baseline="middle" font-size="11" font-weight="800" fill="#ffffff" font-family="Cairo,sans-serif">إعلانات</text><path d="M150 150 L150.0 270.0 A120 120 0 0 1 65.1 234.9 Z" fill="#e6c78a" stroke="#090b10" stroke-width="2"/><text class="lbl" data-tx="118.6" data-ty="225.8" x="118.6" y="225.8" text-anchor="middle" dominant-baseline="middle" font-size="11" font-weight="800" fill="#12100b" font-family="Cairo,sans-serif">خصم 15%</text><path d="M150 150 L65.1 234.9 A120 120 0 0 1 30.0 150.0 Z" fill="#9c7b3c" stroke="#090b10" stroke-width="2"/><text class="lbl" data-tx="74.2" data-ty="181.4" x="74.2" y="181.4" text-anchor="middle" dominant-baseline="middle" font-size="11" font-weight="800" fill="#ffffff" font-family="Cairo,sans-serif">بانر</text><path d="M150 150 L30.0 150.0 A120 120 0 0 1 65.1 65.1 Z" fill="#c49a52" stroke="#090b10" stroke-width="2"/><text class="lbl" data-tx="74.2" data-ty="118.6" x="74.2" y="118.6" text-anchor="middle" dominant-baseline="middle" font-size="11" font-weight="800" fill="#12100b" font-family="Cairo,sans-serif">مكالمة</text><path d="M150 150 L65.1 65.1 A120 120 0 0 1 150.0 30.0 Z" fill="#7d6130" stroke="#090b10" stroke-width="2"/><text class="lbl" data-tx="118.6" data-ty="74.2" x="118.6" y="74.2" text-anchor="middle" dominant-baseline="middle" font-size="11" font-weight="800" fill="#ffffff" font-family="Cairo,sans-serif">خصم 500</text><circle cx="150" cy="150" r="26" fill="#111722" stroke="#d9b36c" stroke-width="2"/><circle cx="150" cy="150" r="6" fill="#d9b36c"/></svg></div></div>
 <div class="acts" style="justify-content:center;margin-top:22px"><button class="btn" id="spin">لف العجلة</button></div>
+<div class="legend"><span>خصم 10% على الموقع</span><span>صفحة زيادة مجانية</span><span>مراجعة صفحة فيسبوك</span><span>شهر إعلانات بنص السعر</span><span>خصم 15% على الموقع</span><span>بانر إعلاني مجانًا</span><span>مكالمة 20 دقيقة</span><span>خصم 500 على المتجر</span></div>
 <div class="wres" id="res" style="display:none"></div>
 <p class="note" style="max-width:520px;margin:16px auto 0">لفة واحدة لكل زائر، والنتيجة بتتسجل على الجهاز فمش هتقدر تلف تاني بعد التحديث. الجايزة بتتخصم من سعر الباقة، ومش بتتجمع مع عرض تاني.</p>
 </div></section>
@@ -168,12 +171,16 @@ btn.addEventListener('click',function(){
   setTimeout(function(){
     var c=('0000'+Math.floor(Math.random()*9000+1000)).slice(-4);
     try{localStorage.setItem(KEY,JSON.stringify({i:idx,c:c}))}catch(e){}
+    var A=360*5+(360-(SEG*idx+SEG/2));
+    document.querySelectorAll('#rot .lbl').forEach(function(t){
+      t.setAttribute('transform','rotate('+(-A)+' '+t.dataset.tx+' '+t.dataset.ty+')');
+    });
     show(idx,c);
   },4400);
 });
 })();
 </script></main><footer><div class="container">
-<div class="logo">ABDALLAH<span>.</span></div>
+<div class="logo" dir="ltr">ABDALLAH<span>.</span></div>
 <p>حلول رقمية | مواقع إلكترونية | تطبيقات | أنظمة أعمال</p>
 <div class="footer-links"><a href="index.html">الرئيسية</a><a href="services.html">خدماتنا</a><a href="work.html">أعمالنا</a><a href="pricing.html">الأسعار</a><a href="offers.html">العروض</a><a href="about.html">من نحن</a><a href="contact.html">تواصل</a><a href="wheel.html">عجلة الحظ</a><a href="order.html">اطلب مشروعك</a></div>
 <p>© <span id="year"></span> ABDALLAH DIGITAL - جميع الحقوق محفوظة</p>
