@@ -1,14 +1,9 @@
-
-<!DOCTYPE html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#090b10">
-<meta name="description" content="ABDALLAH DIGITAL شركة للحلول الرقمية وتصميم وتطوير المواقع والتطبيقات والمتاجر الإلكترونية.">
+<meta name="description" content="حلول رقمية، مواقع وتطبيقات ومتاجر وأنظمة.">
 <title>ABDALLAH DIGITAL | حلول رقمية</title>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-
 <style>
 :root{
 --bg:#090b10;--panel:#111722;--gold:#d9b36c;
@@ -108,381 +103,71 @@ nav a{padding:8px;font-size:14px}
 .heading h2{font-size:26px}
 .stats{gap:20px}
 }
-</style>
-</head>
 
-<body>
-
-<header>
-<div class="container nav">
-<a href="#home" class="logo">ABDALLAH<span>.</span></a>
-<nav id="nav">
-<a href="#home">الرئيسية</a>
-<a href="#about">من نحن</a>
-<a href="#websites">المواقع</a>
-<a href="#apps">التطبيقات</a>
-<a href="#stores">المتاجر</a>
-<a href="#systems">الأنظمة</a>
-<a href="#portfolio">الأعمال</a>
-<a href="#pricing">الأسعار</a>
-<a href="#contact">تواصل معنا</a>
-</nav>
-<a href="#order" class="btn">اطلب مشروعك</a>
+.acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.badge{display:inline-block;font-size:12px;color:var(--gold);border:1px solid #d9b36c66;border-radius:20px;padding:3px 12px;margin-bottom:10px}
+.tile{display:block;background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:18px;transition:.25s}
+.tile:hover{border-color:var(--gold);transform:translateY(-3px)}
+.tile b{display:block;font-size:16px;margin-bottom:6px}
+.tile span{font-size:13px;color:var(--muted);line-height:1.7}
+.tile .go{display:inline-block;margin-top:10px;font-size:13px;color:var(--gold);font-weight:800}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+@media(max-width:900px){.grid4{grid-template-columns:repeat(2,1fr)}}
+.wheelbox{position:relative;width:min(88vw,330px);margin:10px auto 0;aspect-ratio:1}
+.wheelbox svg{width:100%;height:100%;border-radius:50%;box-shadow:0 0 0 6px #161d28}
+.wptr{position:absolute;top:-8px;left:50%;transform:translateX(-50%);width:0;height:0;border-left:13px solid transparent;border-right:13px solid transparent;border-top:20px solid var(--gold);z-index:3}
+.wres{margin-top:18px;background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:18px;text-align:center}
+.wres b{display:block;color:var(--gold);font-size:18px}
+.wres span{display:block;color:var(--muted);font-size:14px;margin-top:6px}
+.field{margin-bottom:14px}
+.pay{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:700px){.pay{grid-template-columns:1fr}}
+.paybox{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:16px}
+.paybox b{display:block;font-size:15px;margin-bottom:6px}
+.paybox code{display:block;font-size:19px;color:var(--gold);font-weight:800;letter-spacing:.04em;direction:ltr;text-align:right}
+.copy{margin-top:10px;font-size:12px;padding:7px 14px;border-radius:8px;border:1px solid var(--gold);background:transparent;color:var(--gold);cursor:pointer;font-weight:800}
+.ref{display:inline-block;background:#161d28;border:1px dashed #d9b36c88;border-radius:8px;padding:6px 14px;color:var(--gold);font-weight:800;direction:ltr}
+.prev{max-width:220px;border-radius:10px;border:1px solid var(--border);display:none;margin-top:12px}
+.step2,.step3{display:none}
+.note{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.8}
+</style></head><body>
+<header><div class="container nav">
+<a href="index.html" class="logo">ABDALLAH<span>.</span></a>
+<nav id="nav"><a href="index.html" class="active">الرئيسية</a><a href="services.html">خدماتنا</a><a href="work.html">أعمالنا</a><a href="pricing.html">الأسعار</a><a href="offers.html">العروض</a><a href="about.html">من نحن</a><a href="contact.html">تواصل</a></nav>
+<a href="order.html" class="btn">اطلب مشروعك</a>
 <button class="menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
-</div>
-</header>
-
+</div></header>
 <main>
-
-<!-- 1 HOME -->
-<div class="page" id="home">
-<section class="hero">
-<div class="container">
-<span class="tag">ABDALLAH DIGITAL | DIGITAL SOLUTIONS</span>
+<section class="hero"><div class="container">
+<span class="tag">حلول رقمية للمشاريع الصغيرة</span>
 <h1>نحول أفكارك إلى<br><span>مشاريع رقمية ناجحة</span></h1>
-<p>نصمم ونطور المواقع الإلكترونية والتطبيقات والمتاجر والأنظمة الرقمية لمساعدة الأفراد والشركات وأصحاب الأعمال على تطوير نشاطهم والوصول إلى عملائهم.</p>
-<div class="actions">
-<a class="btn" href="#order">ابدأ مشروعك الآن</a>
-<a class="btn outline" href="#services">اكتشف خدماتنا</a>
-</div>
-<div class="stats">
-<div><strong>01</strong><span>فكرة مشروعك</span></div>
-<div><strong>02</strong><span>التصميم والتطوير</span></div>
-<div><strong>03</strong><span>التسليم</span></div>
-</div>
-</div>
-</section>
-<section class="section">
-<div class="container">
+<p>نصمم ونطور المواقع والتطبيقات والمتاجر والأنظمة، بمقاس الموبايل الأول، وبتسليم واضح وسعر مكتوب قبل ما نبدأ.</p>
+<div class="acts"><a class="btn" href="order.html">اطلب مشروعك</a><a class="btn outline" href="work.html">شوف أعمالنا</a></div>
+<div class="stats"><div><strong>23</strong><span>مشروع ونموذج</span></div><div><strong>3</strong><span>باقات من 2500</span></div><div><strong>500</strong><span>جنيه شهريًا للإعلانات</span></div></div>
+</div></section>
+<section class="section alt"><div class="container">
 <div class="heading"><small>خدماتنا</small><h2>كل ما يحتاجه مشروعك رقمياً</h2><p>حلول متنوعة في مكان واحد</p></div>
 <div class="grid">
-<div class="card"><div class="icon">🌐</div><h3>المواقع الإلكترونية</h3><p>مواقع تعريفية وتجارية ومواقع للشركات.</p><a class="gold" href="#websites">اكتشف المزيد ←</a></div>
-<div class="card"><div class="icon">📱</div><h3>التطبيقات</h3><p>تطبيقات وحلول إلكترونية للأعمال.</p><a class="gold" href="#apps">اكتشف المزيد ←</a></div>
-<div class="card"><div class="icon">🛒</div><h3>المتاجر الإلكترونية</h3><p>متاجر لعرض المنتجات واستقبال الطلبات.</p><a class="gold" href="#stores">اكتشف المزيد ←</a></div>
-<div class="card"><div class="icon">🍽️</div><h3>أنظمة المطاعم</h3><p>منيو إلكتروني وتنظيم الطلبات.</p><a class="gold" href="#systems">اكتشف المزيد ←</a></div>
-<div class="card"><div class="icon">🏪</div><h3>أنظمة المحلات</h3><p>حلول رقمية للمتاجر والسوبر ماركت.</p><a class="gold" href="#systems">اكتشف المزيد ←</a></div>
-<div class="card"><div class="icon">⚙️</div><h3>أنظمة خاصة</h3><p>تنفيذ أفكار ومشاريع رقمية مخصصة.</p><a class="gold" href="#contact">اطلب استشارة ←</a></div>
-</div>
-</div>
-</section>
-<section class="section alt">
-<div class="container heading">
-<small>ابدأ الآن</small><h2>مشروعك القادم يبدأ بفكرة</h2>
-<p>أرسل لنا فكرتك وسنناقش معك طريقة تنفيذها.</p>
-<a href="#order" class="btn" style="margin-top:20px">اطلب مشروعك</a>
-</div>
-</section>
-</div>
-
-<!-- 2 ABOUT -->
-<div class="page" id="about">
-<div class="inner-hero"><div class="container"><h1>من نحن</h1><p>تعرف على ABDALLAH DIGITAL</p></div></div>
-<section class="section">
-<div class="container two">
-<div class="visual">💻<div><small>ABDALLAH DIGITAL</small></div></div>
-<div>
-<small class="gold">قصتنا ورؤيتنا</small>
-<h2>التقنية ليست مجرد موقع.. إنها وسيلة لتطوير الأعمال</h2>
-<p class="muted">ABDALLAH DIGITAL اسم لنشاط متخصص في تصميم وتطوير المواقع الإلكترونية والتطبيقات وتقديم الحلول الرقمية التي تناسب احتياجات الأفراد والشركات والأنشطة التجارية.</p>
-<p class="muted">نهتم بفهم فكرة العميل أولاً، ثم تحديد الحل المناسب وتصميم تجربة سهلة وعملية للمستخدم.</p>
-<a href="#contact" class="btn">تواصل معنا</a>
-</div>
-</div>
-</section>
-<section class="section alt">
-<div class="container grid">
-<div class="card"><div class="icon">🎯</div><h3>هدفنا</h3><p>تقديم حلول رقمية عملية تساعد المشاريع على التطور.</p></div>
-<div class="card"><div class="icon">💡</div><h3>رؤيتنا</h3><p>تحويل الأفكار إلى منتجات وخدمات رقمية مفيدة.</p></div>
-<div class="card"><div class="icon">🤝</div><h3>أسلوبنا</h3><p>التواصل الواضح والاتفاق على تفاصيل المشروع قبل التنفيذ.</p></div>
-</div>
-</section>
-</div>
-
-<!-- 3 WEBSITES -->
-<div class="page" id="websites">
-<div class="inner-hero"><div class="container"><h1>تصميم المواقع الإلكترونية</h1><p>مواقع احترافية تناسب نشاطك التجاري</p></div></div>
-<section class="section">
-<div class="container">
-<div class="heading"><small>WEBSITE DEVELOPMENT</small><h2>موقعك هو واجهتك على الإنترنت</h2><p>نقدم أنواعاً مختلفة من المواقع الإلكترونية.</p></div>
-<div class="grid">
-<div class="card"><div class="icon">🏢</div><h3>مواقع الشركات</h3><p>عرض خدمات الشركة ومعلوماتها وطرق التواصل.</p></div>
-<div class="card"><div class="icon">👤</div><h3>المواقع الشخصية</h3><p>صفحات تعريفية وسير ذاتية ومعارض أعمال.</p></div>
-<div class="card"><div class="icon">📰</div><h3>مواقع المحتوى</h3><p>مدونات ومجلات ومواقع لنشر المقالات.</p></div>
-<div class="card"><div class="icon">🏬</div><h3>مواقع الخدمات</h3><p>عرض الخدمات واستقبال طلبات العملاء.</p></div>
-<div class="card"><div class="icon">🎓</div><h3>المواقع التعليمية</h3><p>منصات لعرض المحتوى والدورات التعليمية.</p></div>
-<div class="card"><div class="icon">📋</div><h3>مواقع مخصصة</h3><p>مواقع بأفكار ووظائف يتم تحديدها حسب الطلب.</p></div>
-</div>
-<div class="notice">تختلف الإمكانيات والتكلفة حسب التصميم والوظائف المطلوبة والاستضافة.</div>
-</div>
-</section>
-</div>
-
-<!-- 4 APPS -->
-<div class="page" id="apps">
-<div class="inner-hero"><div class="container"><h1>تطوير التطبيقات</h1><p>حلول وتطبيقات إلكترونية للأفراد والشركات</p></div></div>
-<section class="section">
-<div class="container">
-<div class="heading"><small>APPLICATION DEVELOPMENT</small><h2>حول فكرتك إلى تطبيق</h2><p>نناقش فكرتك ونحدد التكنولوجيا المناسبة لتنفيذها.</p></div>
-<div class="grid">
-<div class="card"><div class="icon">📲</div><h3>تطبيقات الخدمات</h3><p>تطبيقات تسهل تقديم الخدمات واستقبال الطلبات.</p></div>
-<div class="card"><div class="icon">🛍️</div><h3>تطبيقات التسوق</h3><p>تطبيقات لعرض المنتجات والتعامل مع العملاء.</p></div>
-<div class="card"><div class="icon">🏢</div><h3>تطبيقات الشركات</h3><p>حلول لتنظيم خدمات وأنشطة المؤسسات.</p></div>
-<div class="card"><div class="icon">📚</div><h3>تطبيقات تعليمية</h3><p>تطبيقات تعليم ومحتوى وتدريب.</p></div>
-<div class="card"><div class="icon">📅</div><h3>تطبيقات الحجز</h3><p>أنظمة حجز مواعيد وتنظيم الخدمات.</p></div>
-<div class="card"><div class="icon">⚙️</div><h3>تطبيقات مخصصة</h3><p>أفكار جديدة يتم تقييمها وتنفيذها حسب المتطلبات.</p></div>
-</div>
-</div>
-</section>
-</div>
-
-<!-- 5 STORES -->
-<div class="page" id="stores">
-<div class="inner-hero"><div class="container"><h1>المتاجر الإلكترونية</h1><p>ابدأ بيع منتجاتك وخدماتك عبر الإنترنت</p></div></div>
-<section class="section">
-<div class="container">
-<div class="heading"><small>ONLINE STORES</small><h2>متجرك الإلكتروني من مكان واحد</h2></div>
-<div class="grid">
-<div class="card"><div class="icon">👕</div><h3>متاجر الملابس</h3><p>عرض الملابس والأقسام والمقاسات والمنتجات.</p></div>
-<div class="card"><div class="icon">💄</div><h3>متاجر التجميل</h3><p>متاجر منتجات العناية والتجميل.</p></div>
-<div class="card"><div class="icon">📱</div><h3>متاجر الإلكترونيات</h3><p>عرض الأجهزة والإكسسوارات والمنتجات.</p></div>
-<div class="card"><div class="icon">🛒</div><h3>متاجر عامة</h3><p>متاجر متعددة الأقسام والمنتجات.</p></div>
-<div class="card"><div class="icon">📦</div><h3>إدارة الطلبات</h3><p>تنظيم طلبات العملاء حسب إمكانيات النظام.</p></div>
-<div class="card"><div class="icon">💳</div><h3>الدفع الإلكتروني</h3><p>إمكانية دراسة ربط بوابات الدفع المناسبة.</p></div>
-</div>
-<a href="#order" class="btn" style="margin-top:30px">اطلب متجرك الآن</a>
-</div>
-</section>
-</div>
-
-<!-- 6 SYSTEMS -->
-<div class="page" id="systems">
-<div class="inner-hero"><div class="container"><h1>أنظمة المطاعم والمحلات</h1><p>حلول رقمية تساعدك في إدارة نشاطك</p></div></div>
-<section class="section">
-<div class="container grid">
-<div class="card"><div class="icon">🍽️</div><h3>منيو إلكتروني</h3><p>قائمة طعام تعرض الأصناف والأسعار والصور.</p><ul><li>تصنيف الأطعمة</li><li>عرض الأسعار</li><li>QR Code</li></ul></div>
-<div class="card"><div class="icon">🧾</div><h3>طلبات المطاعم</h3><p>واجهة لاستقبال طلبات العملاء وتنظيمها.</p><ul><li>بيانات العميل</li><li>اختيار المنتجات</li><li>متابعة الطلب حسب النظام</li></ul></div>
-<div class="card"><div class="icon">🏪</div><h3>السوبر ماركت</h3><p>أنظمة لعرض المنتجات واستقبال الطلبات.</p><ul><li>الأقسام والمنتجات</li><li>الأسعار</li><li>طلبات العملاء</li></ul></div>
-<div class="card"><div class="icon">📊</div><h3>لوحات الإدارة</h3><p>واجهات لإدارة بيانات النشاط حسب متطلبات المشروع.</p></div>
-<div class="card"><div class="icon">📦</div><h3>إدارة المخزون</h3><p>حلول لتنظيم المنتجات والكميات.</p></div>
-<div class="card"><div class="icon">🔧</div><h3>أنظمة مخصصة</h3><p>نحدد معك احتياجات النشاط ونقترح الحل المناسب.</p></div>
-</div>
-</section>
-</div>
-
-<!-- 7 PORTFOLIO -->
-<div class="page" id="portfolio">
-<div class="inner-hero"><div class="container"><h1>معرض الأعمال</h1><p>نماذج لمجالات المشاريع التي يمكن تنفيذها</p></div></div>
-<section class="section">
-<div class="container">
-<div class="heading"><small>OUR PORTFOLIO</small><h2>نماذج المشاريع</h2><p>هذه أمثلة توضيحية لأنواع المشاريع وليست أعمالاً منفذة أو نتائج عملاء.</p></div>
-<div class="grid">
-<div class="card project"><div class="project-img">🏢</div><div class="project-info"><h3>موقع شركة</h3><p>موقع تعريفي لعرض الخدمات.</p></div></div>
-<div class="card project"><div class="project-img">🍔</div><div class="project-info"><h3>منيو مطعم</h3><p>قائمة إلكترونية للأصناف والأسعار.</p></div></div>
-<div class="card project"><div class="project-img">🛒</div><div class="project-info"><h3>متجر إلكتروني</h3><p>متجر لعرض المنتجات والطلبات.</p></div></div>
-<div class="card project"><div class="project-img">📱</div><div class="project-info"><h3>تطبيق خدمات</h3><p>تطبيق لتنظيم الخدمات والطلبات.</p></div></div>
-<div class="card project"><div class="project-img">🎓</div><div class="project-info"><h3>منصة تعليمية</h3><p>موقع لعرض المحتوى التعليمي.</p></div></div>
-<div class="card project"><div class="project-img">📊</div><div class="project-info"><h3>نظام إدارة</h3><p>لوحة تحكم لإدارة البيانات.</p></div></div>
-</div>
-<div class="notice">سيتم إضافة صور وروابط المشاريع الحقيقية هنا بعد تنفيذها.</div>
-</div>
-</section>
-</div>
-
-<!-- 8 PRICING -->
-<div class="page" id="pricing">
-<div class="inner-hero"><div class="container"><h1>الأسعار والباقات</h1><p>حلول تناسب احتياجات مشروعك</p></div></div>
-<section class="section">
-<div class="container">
-<div class="heading"><small>OUR PACKAGES</small><h2>اختر نوع مشروعك</h2><p>السعر النهائي يحدد بعد معرفة تفاصيل التنفيذ.</p></div>
-<div class="grid">
-<div class="card price-card"><h3>الموقع الأساسي</h3><div class="price">حسب الطلب</div><ul><li>تصميم متجاوب</li><li>صفحات تعريفية</li><li>روابط التواصل</li><li>واجهة احترافية</li></ul><a class="btn outline" href="#order">اطلب عرض سعر</a></div>
-<div class="card price-card" style="border-color:var(--gold)"><h3>الموقع المتكامل</h3><div class="price">حسب الطلب</div><ul><li>صفحات متعددة</li><li>مميزات تفاعلية</li><li>تصميم مخصص</li><li>وظائف حسب المشروع</li></ul><a class="btn" href="#order">اطلب عرض سعر</a></div>
-<div class="card price-card"><h3>التطبيقات والأنظمة</h3><div class="price">حسب الطلب</div><ul><li>دراسة الفكرة</li><li>تصميم الواجهات</li><li>تطوير الوظائف</li><li>اختبار وتسليم</li></ul><a class="btn outline" href="#order">اطلب عرض سعر</a></div>
-</div>
-</div>
-</section>
-</div>
-
-<!-- 9 ORDER -->
-<div class="page" id="order">
-<div class="inner-hero"><div class="container"><h1>اطلب مشروعك</h1><p>أرسل تفاصيل مشروعك مباشرة عبر واتساب</p></div></div>
-<section class="section">
-<div class="container two">
-<div>
-<h2>احكِ لنا عن فكرتك</h2>
-<p class="muted">املأ البيانات وسنجهز رسالة تحتوي على تفاصيل طلبك لإرسالها إلينا على واتساب.</p>
-<div class="contact-item"><b>✓</b> تحديد احتياجات المشروع</div>
-<div class="contact-item"><b>✓</b> مناقشة المميزات المطلوبة</div>
-<div class="contact-item"><b>✓</b> تحديد التكلفة والمدة</div>
-</div>
-<form id="orderForm">
-<label>الاسم بالكامل</label>
-<input id="clientName" required placeholder="اسمك">
-<label>رقم الهاتف</label>
-<input id="clientPhone" required type="tel" placeholder="رقم هاتفك">
-<label>اسم الشركة أو النشاط (اختياري)</label>
-<input id="businessName" placeholder="اسم نشاطك">
-<label>نوع المشروع</label>
-<select id="projectType" required>
-<option value="">اختر المشروع</option>
-<option>موقع إلكتروني</option>
-<option>تطبيق إلكتروني</option>
-<option>متجر إلكتروني</option>
-<option>منيو مطعم</option>
-<option>نظام سوبر ماركت</option>
-<option>نظام إدارة</option>
-<option>مشروع آخر</option>
-</select>
-<label>الميزانية المتوقعة (اختياري)</label>
-<select id="budget">
-<option>لم أحدد بعد</option>
-<option>أقل من 1000 جنيه</option>
-<option>1000 - 3000 جنيه</option>
-<option>3000 - 5000 جنيه</option>
-<option>5000 - 10000 جنيه</option>
-<option>أكثر من 10000 جنيه</option>
-</select>
-<label>تفاصيل المشروع</label>
-<textarea id="projectDetails" required placeholder="اكتب فكرتك والمميزات التي تريدها..."></textarea>
-<button class="btn" type="submit">إرسال الطلب عبر واتساب</button>
-</form>
-</div>
-</section>
-</div>
-
-<!-- 10 CONTACT -->
-<div class="page" id="contact">
-<div class="inner-hero"><div class="container"><h1>اتصل بنا</h1><p>يسعدنا استقبال استفساراتك ومناقشة مشروعك</p></div></div>
-<section class="section">
-<div class="container two">
-<div>
-<h2>تواصل معنا الآن</h2>
-<p class="muted">للاستفسار عن خدماتنا أو طلب تنفيذ مشروع جديد، يمكنك التواصل مباشرة.</p>
-<div class="contact-item"><b>واتساب:</b> 01208485732</div>
-<div class="contact-item"><b>مجال العمل:</b> المواقع والتطبيقات والحلول الرقمية</div>
-<div class="contact-item"><b>العملاء:</b> أفراد وشركات وأنشطة تجارية</div>
-<a class="btn" href="https://wa.me/201208485732" target="_blank" style="margin-top:25px">ابدأ محادثة واتساب</a>
-</div>
-<div class="visual">📞<div><small>WE ARE HERE TO HELP</small></div></div>
-</div>
-</section>
-</div>
-
-<!-- FAQ -->
-<div class="page" id="faq">
-<div class="inner-hero"><div class="container"><h1>الأسئلة الشائعة</h1><p>إجابات عن أهم الاستفسارات</p></div></div>
-<section class="section">
-<div class="container">
-<details><summary>هل يمكن تنفيذ موقع لأي نشاط تجاري؟</summary><p>نعم، يمكن مناقشة احتياجات الشركات والمتاجر والمطاعم والأنشطة المختلفة.</p></details>
-<details><summary>هل الموقع يعمل على الهاتف؟</summary><p>يتم مراعاة توافق التصميم مع شاشات الهواتف والكمبيوتر.</p></details>
-<details><summary>كيف يتم تحديد السعر؟</summary><p>حسب عدد الصفحات والوظائف والتصميم والتقنيات المطلوبة.</p></details>
-<details><summary>هل يمكن تنفيذ فكرة خاصة؟</summary><p>نعم، أرسل تفاصيل فكرتك لمراجعتها وتحديد إمكانية التنفيذ.</p></details>
-<details><summary>كيف أطلب خدمة؟</summary><p>يمكنك استخدام نموذج طلب المشروع وإرساله عبر واتساب.</p></details>
-<details><summary>هل توجد استضافة ودومين؟</summary><p>يتم الاتفاق على الاستضافة والدومين حسب المشروع، وقد تكون تكلفتهما منفصلة.</p></details>
-</div>
-</section>
-</div>
-
-<!-- PRIVACY -->
-<div class="page" id="privacy">
-<div class="inner-hero"><div class="container"><h1>سياسة الخصوصية</h1></div></div>
+<div class="card"><div class="icon">🌐</div><h3>المواقع الإلكترونية</h3><p>مواقع تعريفية وتجارية ومواقع للشركات.</p></div>
+<div class="card"><div class="icon">📱</div><h3>التطبيقات</h3><p>تطبيقات وحلول إلكترونية للأعمال.</p></div>
+<div class="card"><div class="icon">🛒</div><h3>المتاجر الإلكترونية</h3><p>متاجر لعرض المنتجات واستقبال الطلبات.</p></div>
+<div class="card"><div class="icon">🍽️</div><h3>أنظمة المطاعم</h3><p>منيو إلكتروني وتنظيم الطلبات.</p></div>
+<div class="card"><div class="icon">🏪</div><h3>أنظمة المحلات</h3><p>حلول رقمية للمتاجر والسوبر ماركت.</p></div>
+<div class="card"><div class="icon">⚙️</div><h3>أنظمة خاصة</h3><p>تنفيذ أفكار ومشاريع رقمية مخصصة.</p></div>
+</div></div></section>
 <section class="section"><div class="container">
-<h2>خصوصية بيانات العملاء</h2>
-<p class="muted">نحترم خصوصية الزوار والعملاء. البيانات التي تدخلها في نموذج الطلب يتم استخدامها لتجهيز رسالة واتساب وإرسالها بموافقتك. لا توجد قاعدة بيانات مرتبطة بهذا الإصدار من الموقع.</p>
-<h3 style="margin-top:25px">المعلومات المستخدمة</h3>
-<p class="muted">قد تتضمن الاسم ورقم الهاتف واسم النشاط وتفاصيل المشروع التي يكتبها العميل بنفسه.</p>
-<h3 style="margin-top:25px">التواصل</h3>
-<p class="muted">عند الضغط على زر الإرسال، يتم فتح واتساب لإرسال البيانات إلى صاحب الموقع. تخضع الرسائل لسياسة الخصوصية الخاصة بواتساب.</p>
+<div class="heading"><small>أعمالنا</small><h2>19 نموذج لمحلات + 4 منتجات شغالة</h2><p>كل واحد صفحة كاملة تفتح على النت</p></div>
+<div class="acts" style="justify-content:center"><a class="btn" href="work.html">افتح الأعمال</a><a class="btn outline" href="pricing.html">الأسعار</a></div>
 </div></section>
-</div>
-
-<!-- TERMS -->
-<div class="page" id="terms">
-<div class="inner-hero"><div class="container"><h1>الشروط والأحكام</h1></div></div>
-<section class="section"><div class="container">
-<h2>شروط التعامل وتنفيذ المشاريع</h2>
-<p class="muted">باستخدام الموقع أو طلب إحدى الخدمات، يوافق العميل على الشروط التالية:</p>
-<div class="contact-item">1. يتم تحديد نطاق المشروع والمميزات المطلوبة قبل بدء التنفيذ.</div>
-<div class="contact-item">2. يتم الاتفاق على السعر والمدة وطريقة الدفع بشكل واضح.</div>
-<div class="contact-item">3. أي إضافات خارج الاتفاق الأولي قد تتطلب تكلفة ومدة إضافية.</div>
-<div class="contact-item">4. لا يبدأ تنفيذ المشروع إلا بعد الاتفاق على التفاصيل.</div>
-<div class="contact-item">5. يلتزم العميل بتوفير المعلومات والمواد اللازمة لتنفيذ المشروع.</div>
-</div></section>
-</div>
-
-</main>
-
-<footer>
-<div class="container">
+<section class="section alt"><div class="container">
+<div class="heading"><small>العروض</small><h2>عروض شغالة وعجلة حظ</h2><p>مراجعة مجانية لصفحتك على فيسبوك، صفحة زيادة، وأول شهر إعلانات بنص السعر</p></div>
+<div class="acts" style="justify-content:center"><a class="btn" href="offers.html">شوف العروض</a><a class="btn outline" href="wheel.html">العب العجلة</a></div>
+</div></section></main><footer><div class="container">
 <div class="logo">ABDALLAH<span>.</span></div>
 <p>حلول رقمية | مواقع إلكترونية | تطبيقات | أنظمة أعمال</p>
-<div class="footer-links">
-<a href="#home">الرئيسية</a>
-<a href="#about">من نحن</a>
-<a href="#services">الخدمات</a>
-<a href="#portfolio">الأعمال</a>
-<a href="#faq">الأسئلة الشائعة</a>
-<a href="#privacy">الخصوصية</a>
-<a href="#terms">الشروط والأحكام</a>
-<a href="#contact">اتصل بنا</a>
-</div>
+<div class="footer-links"><a href="index.html">الرئيسية</a><a href="services.html">خدماتنا</a><a href="work.html">أعمالنا</a><a href="pricing.html">الأسعار</a><a href="offers.html">العروض</a><a href="about.html">من نحن</a><a href="contact.html">تواصل</a><a href="wheel.html">عجلة الحظ</a><a href="order.html">اطلب مشروعك</a></div>
 <p>© <span id="year"></span> ABDALLAH DIGITAL - جميع الحقوق محفوظة</p>
-</div>
-</footer>
-
-<a class="whatsapp" href="https://wa.me/201208485732" target="_blank" aria-label="واتساب">✆</a>
-
-<script>
-const whatsappNumber = "201208485732";
-
-const pages = [
-"home","about","websites","apps","stores","systems",
-"portfolio","pricing","order","contact","faq","privacy","terms"
-];
-
-function showPage(){
- let page = location.hash.replace("#","");
- if(!pages.includes(page)) page="home";
-
- document.querySelectorAll(".page").forEach(p=>{
-  p.classList.toggle("active",p.id===page);
- });
-
- document.querySelectorAll("nav a").forEach(a=>{
-  a.classList.toggle("active",a.getAttribute("href")==="#"+page);
- });
-
- document.getElementById("nav").classList.remove("open");
- window.scrollTo(0,0);
-}
-
-window.addEventListener("hashchange",showPage);
-window.addEventListener("load",showPage);
-
-document.getElementById("year").textContent=new Date().getFullYear();
-
-document.getElementById("orderForm").addEventListener("submit",function(e){
- e.preventDefault();
-
- const name=document.getElementById("clientName").value.trim();
- const phone=document.getElementById("clientPhone").value.trim();
- const business=document.getElementById("businessName").value.trim();
- const type=document.getElementById("projectType").value;
- const budget=document.getElementById("budget").value;
- const details=document.getElementById("projectDetails").value.trim();
-
- const message=
- "طلب مشروع جديد - ABDALLAH DIGITAL\n\n"+
- "الاسم: "+name+"\n"+
- "رقم الهاتف: "+phone+"\n"+
- "النشاط: "+(business||"غير محدد")+"\n"+
- "نوع المشروع: "+type+"\n"+
- "الميزانية: "+budget+"\n"+
- "تفاصيل المشروع: "+details;
-
- const url="https://wa.me/"+whatsappNumber+"?text="+encodeURIComponent(message);
- window.open(url,"_blank");
-});
-</script>
-</body>
-</html>
+</div></footer>
+<a class="whatsapp" href="https://wa.me/201208485732?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84" aria-label="واتساب">💬</a>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
