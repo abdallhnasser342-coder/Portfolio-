@@ -104,6 +104,8 @@ nav a{padding:8px;font-size:14px}
 .stats{gap:20px}
 }
 
+.legend{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;max-width:560px;margin:18px auto 0}
+.legend span{font-size:12px;color:var(--gold);border:1px solid #d9b36c44;border-radius:20px;padding:4px 11px}
 .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
 .badge{display:inline-block;font-size:12px;color:var(--gold);border:1px solid #d9b36c66;border-radius:20px;padding:3px 12px;margin-bottom:10px}
 .tile{display:block;background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:18px;transition:.25s}
@@ -132,7 +134,7 @@ nav a{padding:8px;font-size:14px}
 .note{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.8}
 </style></head><body>
 <header><div class="container nav">
-<a href="index.html" class="logo">ABDALLAH<span>.</span></a>
+<a href="index.html" class="logo" dir="ltr">ABDALLAH<span>.</span></a>
 <nav id="nav"><a href="index.html">الرئيسية</a><a href="services.html">خدماتنا</a><a href="work.html">أعمالنا</a><a href="pricing.html">الأسعار</a><a href="offers.html">العروض</a><a href="about.html">من نحن</a><a href="contact.html">تواصل</a></nav>
 <a href="order.html" class="btn">اطلب مشروعك</a>
 <button class="menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
@@ -159,17 +161,17 @@ nav a{padding:8px;font-size:14px}
 <div class="paybox"><b>فودافون كاش</b><code>01208485732</code><button class="copy" data-copy="01208485732">نسخ الرقم</button></div>
 <div class="paybox"><b>إنستاباي (IPN على نفس الرقم)</b><code>01208485732</code><button class="copy" data-copy="01208485732">نسخ الرقم</button></div>
 </div>
-<p class="note">المبلغ المطلوب: <b id="amt" style="color:var(--gold)">2500</b> جنيه. رقم الأوردر: <span class="ref" id="ref">—</span></p>
+<p class="note">المبلغ المطلوب: <b id="amt" style="color:var(--gold)">2500</b> جنيه. <span id="refwrap" style="display:none">رقم الأوردر: <span class="ref" id="ref">—</span></span></p>
 <div class="notice">الدفع بالفيزا أونلاين مش متاح: محتاج حساب تاجر من Paymob أو فوري. الطريقة الحالية تحويل على الرقم ورفع صورة التحويل.</div>
 <div class="step3" id="s3">
 <label style="margin-top:16px">صورة التحويل</label>
 <input type="file" id="file" accept="image/*">
 <img class="prev" id="prev" alt="صورة التحويل">
 <div class="acts">
-<button class="btn" id="send" type="button">حوّل وابعت صورة التحويل</button>
+<button class="btn" id="send" type="button">ابعت على واتساب</button>
 <button class="btn outline" id="copyall" type="button">نسخ التفاصيل</button>
 </div>
-<p class="note" id="hint">هيتم فتح واتساب ومعاه صورة التحويل والتفاصيل ورقم الأوردر.</p>
+<p class="note" id="hint">أول ما تختار صورة التحويل، هيتم فتح واتساب لوحده ومعاه التفاصيل والصورة. رقم الأوردر هيظهر بعد كده.</p>
 </div>
 </div>
 </div>
@@ -192,6 +194,7 @@ document.getElementById('of').addEventListener('submit',function(e){
   '\n\nحوّلت على فودافون كاش / إنستاباي على 01208485732، وصورة التحويل مرفقة.';
  document.getElementById('amt').textContent=amt;
  document.getElementById('ref').textContent=ref;
+ document.getElementById('refwrap').style.display='none';
  document.getElementById('s2').style.display='block';
  document.getElementById('s3').style.display='block';
  document.getElementById('s2').scrollIntoView({behavior:'smooth',block:'start'});
@@ -199,20 +202,33 @@ document.getElementById('of').addEventListener('submit',function(e){
 document.querySelectorAll('.copy').forEach(function(b){
  b.addEventListener('click',function(){navigator.clipboard.writeText(b.dataset.copy);b.textContent='تم النسخ';setTimeout(function(){b.textContent='نسخ الرقم'},1500)});
 });
-document.getElementById('file').addEventListener('change',function(){
- var f=this.files[0];if(!f)return;var img=document.getElementById('prev');
- img.src=URL.createObjectURL(f);img.style.display='block';
+var sent=false;
+async function deliver(f){
+ var hint=document.getElementById('hint');
+ var txt=order+(f?'':'\n\n(هرفق صورة التحويل هنا)');
+ if(f&&navigator.canShare&&navigator.canShare({files:[f]})){
+   try{await navigator.share({files:[f],text:txt});hint.textContent='اتبعتت على واتساب.';sent=true;return true}
+   catch(err){if(err&&err.name==='AbortError'){hint.textContent='شاشة المشاركة اتقفلت. اضغط «ابعت على واتساب» تحت.'}}
+ }
+ var w=window.open(WA+'?text='+encodeURIComponent(txt),'_blank');
+ if(w){hint.textContent='فتحنا واتساب بالتفاصيل — ارفق صورة التحويل في المحادثة.';sent=true;return true}
+ hint.textContent='المتصفح منع الفتح التلقائي. اضغط «ابعت على واتساب» تحت.';
+ return false;
+}
+document.getElementById('file').addEventListener('change',async function(){
+ var f=this.files[0];if(!f)return;
+ var img=document.getElementById('prev');img.src=URL.createObjectURL(f);img.style.display='block';
+ if(!ref){alert('املأ الطلب الأول');return}
+ if(sent){document.getElementById('hint').textContent='الصورة اتغيرت. اضغط «ابعت على واتساب» لو عايز تبعت النسخة الجديدة.';return}
+ document.getElementById('hint').textContent='بنجهز الطلب وبنفتح واتساب…';
+ await deliver(f);
+ document.getElementById('refwrap').style.display='inline';
 });
 document.getElementById('send').addEventListener('click',async function(){
  var f=document.getElementById('file').files[0];
- var hint=document.getElementById('hint');
  if(!ref){alert('املأ الطلب الأول');return}
- var txt=order+(f?'':'\n\n(هرفق صورة التحويل هنا)');
- if(f&&navigator.canShare&&navigator.canShare({files:[f]})){
-   try{await navigator.share({files:[f],text:txt});hint.textContent='اتبعتت. لو لسه مظهرتش في واتساب ابعت التفاصيل من الزر التاني.';return}catch(err){}
- }
- window.open(WA+'?text='+encodeURIComponent(txt),'_blank');
- hint.textContent='فتحنا واتساب بالتفاصيل — ارفق صورة التحويل في المحادثة.';
+ await deliver(f);
+ document.getElementById('refwrap').style.display='inline';
 });
 document.getElementById('copyall').addEventListener('click',function(){
  if(!ref){alert('املأ الطلب الأول');return}
@@ -222,7 +238,7 @@ var q=new URLSearchParams(location.search).get('p');
 if(q){var s=document.getElementById('pkg');for(var i=0;i<s.options.length;i++){if(s.options[i].text.indexOf(q)>-1){s.selectedIndex=i;break}}}
 })();
 </script></main><footer><div class="container">
-<div class="logo">ABDALLAH<span>.</span></div>
+<div class="logo" dir="ltr">ABDALLAH<span>.</span></div>
 <p>حلول رقمية | مواقع إلكترونية | تطبيقات | أنظمة أعمال</p>
 <div class="footer-links"><a href="index.html">الرئيسية</a><a href="services.html">خدماتنا</a><a href="work.html">أعمالنا</a><a href="pricing.html">الأسعار</a><a href="offers.html">العروض</a><a href="about.html">من نحن</a><a href="contact.html">تواصل</a><a href="wheel.html">عجلة الحظ</a><a href="order.html">اطلب مشروعك</a></div>
 <p>© <span id="year"></span> ABDALLAH DIGITAL - جميع الحقوق محفوظة</p>
